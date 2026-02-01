@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins&display=swap");
+
+ *{
+    margin: 1.5%;
+ }
+ body{
+    background-color:teal;
+ }
+
+ .wrapper{
+    width: 90%;
+    align-items: center;
+    height: 100%;
+    padding: 25px;
+    border-radius: 10px;
+    background-color:#dde1e7 ;
+    box-shadow: -3px -3px 7px #ffffff73,
+    2px 2px 5px #5e687949;
+}
+
+.keys{
+    display: flex;
+    justify-content: center;
+}
+
+input{
+    height: 50px;
+    width: 80px;
+    align-content: center;
+    justify-items: center;
+    background: #121313;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    box-shadow: -3px -3px 7px #ffffff73,
+    2px 2px 5px #5e687949;
+    font-family: "poppins", sans-serif;
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    }
+
+    input:focus{
+        color: #3498db;
+        font-size: 19px;
+        box-shadow: inset -3px -3px 7px #ffffff73,
+        inset 2px 2px 5px #5e687949;
+    }
+
+    input[value="backspace"]{
+        width: 10%;
+    }
+
+    input[value="tab"]{
+        width: 10%;
+    }
+
+    input[value="caps lock"]{
+        width: 8%;
+    }
+
+    input[value="enter"]{
+        width: 12%;
+    }
+
+    input[value="shift"]{
+        width: 13%;
+    }
+
+    input[value="SPACE"]{
+        width: 60%;
+
+    }
+    .cute-footer{
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px 24px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+ }
+ .cute-footer p{
+    margin: 0;
+    color: #ececec;
+    font-size: 0.9rem;
+    text-align: center;
+    letter-spacing: 1px;
+ } 
