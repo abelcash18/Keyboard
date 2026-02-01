@@ -7,7 +7,10 @@
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div class="wrapper">
+    <div class="display-wrap">
+            <textarea id="display" rows="3" placeholder="Click any key to show here..."></textarea>
+        </div>
+    <div class="wrapper">        
           <div class="keys">
             <input type="button" value="esc">
             <input type="button" value="F1">            
@@ -100,15 +103,16 @@
             <input type="button" value="alt">
             <input type="button" value="==">
             <input type="button" value="ctrl">
-            <input type="button" value="<">
-            <input type="button" value="^">
-            <input type="button" value="v">
-            <input type="button" value=">">
-                   </div>
-    </div>
+            <input type="button" value="←" class="arrow-btn">
+            <input type="button" value="↑" class="arrow-btn">
+            <input type="button" value="↓" class="arrow-btn">
+            <input type="button" value="→" class="arrow-btn">
+        </div>
+            </div>
      <footer class="cute-footer">
       <p> Hp elitebook G7 Keyboard   </p>
       <p>© 2026 Joseph Abel</p>
-    </footer> 
-</body>
+    </footer>
+    <script src="index.js"></script> 
+       </body>
 </html>

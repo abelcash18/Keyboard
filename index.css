@@ -1,7 +1,9 @@
 @import url("https://fonts.googleapis.com/css?family=Poppins&display=swap");
 
  *{
-    margin: 1.5%;
+    margin: 1%;
+    padding: 0;
+    box-sizing: border-box;
  }
  body{
     background-color:teal;
@@ -9,13 +11,35 @@
 
  .wrapper{
     width: 90%;
-    align-items: center;
-    height: 100%;
-    padding: 25px;
+    margin: auto;
+    margin-top: 30px;
+    height: 80%;
+    padding: 20px;
     border-radius: 10px;
     background-color:#dde1e7 ;
     box-shadow: -3px -3px 7px #ffffff73,
     2px 2px 5px #5e687949;
+}
+
+.display-wrap{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+#display{
+    width: 75%;
+    resize: none;
+    height: 70px;
+    font-size: 18px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cfcfcf;
+    font-family: "poppins", sans-serif;
+    caret-color: #3498db;
+    caret-width: 2px;
+    background-color: #f9f9f9;
 }
 
 .keys{
@@ -58,7 +82,7 @@ input{
     }
 
     input[value="caps lock"]{
-        width: 8%;
+        width: 9%;
     }
 
     input[value="enter"]{
@@ -73,7 +97,8 @@ input{
         width: 60%;
 
     }
-    .cute-footer{
+
+     .cute-footer{
     position: fixed;
     bottom: 20px;
     left: 50%;
@@ -86,8 +111,51 @@ input{
  }
  .cute-footer p{
     margin: 0;
-    color: #ececec;
+    color: #0e0e0e;
     font-size: 0.9rem;
     text-align: center;
     letter-spacing: 1px;
  } 
+
+@media (max-width: 600px){
+    #display{
+        width: 95%;
+        height: 140px;
+        font-size: 20px;
+        padding: 14px;
+    }
+
+    .keys{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    input{
+        height: 56px;
+        width: 64px;
+        padding: 8px;
+        margin: 6px;
+        font-size: 18px;
+        border-radius: 8px;
+    }
+
+    input[value="SPACE"]{
+        width: 80%;
+    }
+
+    input[value="backspace"],
+    input[value="tab"]{
+        width: 26%;
+    }
+
+    input[value="enter"]{
+        width: 36%;
+    }
+
+    .cute-footer{
+        bottom: 10px;
+        padding: 8px 16px;
+    }
+}
